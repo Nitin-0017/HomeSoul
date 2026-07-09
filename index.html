@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>HomeSoul | Minimalist Sustainable Home Decor</title>
+  <meta name="description" content="Discover warm, minimalist, and sustainably sourced home decor. Handcrafted by local artisans using FSC-certified wood, recycled metals, and organic textiles.">
+  <meta name="keywords" content="sustainable home decor, minimalist furniture, organic interior design, artisan furniture, eco friendly lighting">
+  <meta name="author" content="HomeSoul">
+  
+  <meta property="og:title" content="HomeSoul | Minimalist Sustainable Decor">
+  <meta property="og:description" content="Discover warm, minimalist, and sustainably sourced home decor. Handcrafted by local artisans.">
+  <meta property="og:image" content="assets/images/hero-home.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo" aria-label="HomeSoul Homepage">HOMESOUL</a>
+      
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        <span class="hamburger-box">
+          <span class="hamburger-inner"></span>
+        </span>
+      </button>
+
+      <nav id="main-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#catalog" class="nav-link">Collection</a></li>
+          <li><a href="#about" class="nav-link">Our Story</a></li>
+          <li><a href="#contact" class="nav-link nav-btn">Book Consultation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" class="hero-section" aria-label="Introduction">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1>Warm, Minimalist Spaces Handcrafted for Conscious Living</h1>
+          <p class="hero-subtext">Sustainably sourced timber, organic textiles, and handmade ceramics designed to bring natural elegance and tranquil warmth into your home.</p>
+          <a href="#catalog" class="btn btn-primary">Explore Collection</a>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="assets/images/hero-home.jpg" alt="Bright minimalist living room with warm light, raw wood coffee table, beige couch, and plants" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="catalog-container">
+        
+        <header class="section-header">
+          <h2 id="catalog-heading">Our Curated Collection</h2>
+          <p>Every piece is uniquely handcrafted by independent artisans using organic, renewable, or recycled materials.</p>
+        </header>
+
+        <div class="filter-wrapper">
+          <div class="filter-tabs" role="tablist" aria-label="Product Categories">
+            <button class="filter-tab active" role="tab" aria-selected="true" aria-controls="product-grid" data-filter="all">All Items</button>
+            <button class="filter-tab" role="tab" aria-selected="false" aria-controls="product-grid" data-filter="furniture">Furniture</button>
+            <button class="filter-tab" role="tab" aria-selected="false" aria-controls="product-grid" data-filter="lighting">Lighting</button>
+            <button class="filter-tab" role="tab" aria-selected="false" aria-controls="product-grid" data-filter="accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid" role="region" aria-live="polite">
+          
+          <article class="product-card" data-category="furniture">
+            <div class="product-img-wrapper">
+              <span class="badge badge-accent">Best Seller</span>
+              <img src="assets/images/oak-stool.jpg" alt="Minimalist solid white oak stool with three tapered legs on a grey floor">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Furniture</span>
+              <h3 class="product-title">Oak Wood Stool</h3>
+              <span class="product-price">₹980</span>
+              <p class="product-desc">Made from sustainably harvested FSC European White Oak and finished with natural linseed oil.</p>
+              <button class="btn btn-secondary btn-view-details" data-id="1">View Details</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lighting">
+            <div class="product-img-wrapper">
+              <span class="badge badge-eco">Recycled</span>
+              <img src="assets/images/brass-lamp.jpg" alt="Spun brass pendant light fixture hanging from kitchen ceiling with glowing warm light bulb">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Lighting</span>
+              <h3 class="product-title">Brass Pendant Lamp</h3>
+              <span class="product-price">₹820</span>
+              <p class="product-desc">Hand-spun from 100% recycled brass, suspended from a textured organic cotton cord cover.</p>
+              <button class="btn btn-secondary btn-view-details" data-id="2">View Details</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <div class="product-img-wrapper">
+              <span class="badge badge-eco">Organic</span>
+              <img src="assets/images/clay-vase.jpg" alt="Terracotta clay flower vase holding wildflowers sitting on a floating stone shelf">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Accessories</span>
+              <h3 class="product-title">Terracotta Clay Vase</h3>
+              <span class="product-price">₹450</span>
+              <p class="product-desc">Individually thrown by local potters using natural clay, featuring a textured, unglazed exterior.</p>
+              <button class="btn btn-secondary btn-view-details" data-id="3">View Details</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <div class="product-img-wrapper">
+              <span class="badge badge-eco">Organic</span>
+              <img src="assets/images/linen-cushion.jpg" alt="Beige textured organic linen cushion resting on a light wood armchair">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Accessories</span>
+              <h3 class="product-title">Linen Cushion Cover</h3>
+              <span class="product-price">₹650</span>
+              <p class="product-desc">Woven from flax fibers using traditional looms. Colored with plant-based botanical dyes.</p>
+              <button class="btn btn-secondary btn-view-details" data-id="4">View Details</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <div class="product-img-wrapper">
+              <span class="badge badge-eco">Sustainable</span>
+              <img src="assets/images/rattan-basket.jpg" alt="Circular hand-woven rattan storage basket holding knitted throws next to a floor plant">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Accessories</span>
+              <h3 class="product-title">Woven Rattan Basket</h3>
+              <span class="product-price">₹990</span>
+              <p class="product-desc">Hand-braided from wild harvested climbing palm fibers. Strong, flexible, and completely biodegradable.</p>
+              <button class="btn btn-secondary btn-view-details" data-id="5">View Details</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="about-container">
+        <div class="about-image-wrapper">
+          <img src="assets/images/artisan-wood.jpg" alt="Artisan handiwork in a bright carpentry workshop" class="about-img">
+        </div>
+        <div class="about-content">
+          <h2 id="about-heading">Sustainably Sourced, Beautifully Handcrafted</h2>
+          <p class="section-desc">We believe that a beautiful home should nurture its occupants without compromising our planet. HomeSoul was founded on the principle of bringing timeless design back to its natural origins.</p>
+          
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <h3 class="pillar-title">Local Craftsmanship</h3>
+              <p>By partner-sourcing directly with small craft studios, we support local woodworkers and help preserve traditional crafting techniques.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3 class="pillar-title">Low Carbon Footprint</h3>
+              <p>All items are manufactured close to their primary resource nodes and shipped flat-packed where possible to minimize transport volume and emissions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-container">
+        
+        <div class="contact-info">
+          <h2 id="contact-heading">Book a Styling Consultation</h2>
+          <p>Let our design team help you plan your space. Share details about your home layout, light directions, and aesthetic interests, and we will create a tailored, sustainable design proposal for you.</p>
+          <div class="contact-meta">
+            <p><strong>Working Hours:</strong> Monday – Friday, 9:00 AM – 5:00 PM EST</p>
+            <p><strong>Direct Inquiries:</strong> <a href="mailto:hello@homesoul.com">hello@homesoul.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="consultation-form" class="consultation-form" novalidate>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="user-name">Full Name</label>
+                <input type="text" id="user-name" name="name" placeholder="John Doe" required aria-required="true">
+                <span class="error-msg" id="name-error" aria-live="polite"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="user-email">Email Address</label>
+                <input type="email" id="user-email" name="email" placeholder="john@example.com" required aria-required="true">
+                <span class="error-msg" id="email-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service-type">Consultation Type</label>
+              <select id="service-type" name="service" required aria-required="true">
+                <option value="" disabled selected>Select a service option...</option>
+                <option value="living-room">Living Room Curation</option>
+                <option value="lighting">Lighting & Glow Advice</option>
+                <option value="full-home">Complete Home Styling</option>
+              </select>
+              <span class="error-msg" id="service-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="user-message">Describe Your Space</label>
+              <textarea id="user-message" name="message" rows="4" placeholder="Share room dimensions, light exposure, or custom woodwork needs..." required aria-required="true"></textarea>
+              <span class="error-msg" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Submit Booking Request</button>
+            
+            <div id="form-success" class="form-success-alert" role="alert" aria-hidden="true" style="display: none;">
+              <span class="success-icon" aria-hidden="true">✓</span>
+              <div class="success-content">
+                <strong>Request Sent Successfully!</strong>
+                <p>Thank you for reaching out. A styling specialist will review your space details and email you within 24 business hours.</p>
+              </div>
+            </div>
+            
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-brand">
+        <span class="footer-logo">HOMESOUL</span>
+        <p class="footer-tagline">Minimalist sustainable decor, custom crafted for organic interiors.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation Links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Back to Top</a></li>
+          <li><a href="#catalog">Collection</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Consultation</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-legal" aria-label="Sustainability & Legal Information">
+        <h4>Sustainability</h4>
+        <ul>
+          <li><a href="#" class="footer-static-link">Eco Certifications</a></li>
+          <li><a href="#" class="footer-static-link">Accessibility Statement</a></li>
+          <li><a href="#" class="footer-static-link">Privacy Policy</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Follow HomeSoul on Instagram">IG</a>
+          <a href="#" aria-label="Follow HomeSoul on Pinterest">PIN</a>
+          <a href="#" aria-label="Follow HomeSoul on Facebook">FB</a>
+        </div>
+      </div>
+
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 HomeSoul. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+    <div class="modal-overlay" tabindex="-1"></div>
+    <div class="modal-container">
+      <button id="modal-close" class="modal-close" aria-label="Close Product Details">&times;</button>
+      <div id="modal-content" class="modal-content-body">
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
