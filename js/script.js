@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================================================
   // 1. Mobile Navigation Menu Toggle
   // ==========================================================================
+
   const menuToggle = document.getElementById('menu-toggle');
   const mainNav = document.getElementById('main-nav');
   
@@ -20,6 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.style.overflow = '';
       }
     });
+    
 
     const navLinks = mainNav.querySelectorAll('.nav-link');
     navLinks.forEach(link => {
